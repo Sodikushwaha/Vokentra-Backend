@@ -9,7 +9,7 @@ const {
     getDepartmentById,
     updateDepartment,
     deleteDepartment
-} = require("../controllers/departmentController");
+} = require("../controllers/DepartmentController");
 
 router.post("/create", createDepartment);
 
