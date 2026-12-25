@@ -6,7 +6,7 @@ dotenv.config();
 const userRoutes = require("./routes/userRoutes");
 const departmentRoutes = require("./routes/DepartmentRoutes");
 const interviewRoutes = require("./routes/interviewRoutes");
-const interviewResultRoutes = require("./routes/InterviewResultRoutes");
+const interviewResultRoutes = require("./routes/interviewResultRoutes");
 
 
 const app = express();
