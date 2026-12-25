@@ -10,7 +10,7 @@ const {
     getInterviewResult,
     getUserInterviewResults,
     deleteInterviewResult
-} = require("../controllers/interviewResultController");
+} = require("../controllers/InterviewResultController");
 
 
 // Save Interview Answer
