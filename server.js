@@ -4,7 +4,7 @@ const connectDB = require("./config/db");
 const dotenv = require("dotenv");
 dotenv.config();
 const userRoutes = require("./routes/userRoutes");
-const departmentRoutes = require("./routes/departmentRoutes");
+const departmentRoutes = require("./routes/DepartmentRoutes");
 const interviewRoutes = require("./routes/interviewRoutes");
 const interviewResultRoutes = require("./routes/interviewResultRoutes");
 
